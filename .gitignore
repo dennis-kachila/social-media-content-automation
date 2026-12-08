@@ -1,0 +1,12 @@
+node_modules/
+output/
+*.mp4
+*.mov
+*.mkv
+*.webm
+.env
+credentials/
+project/
+.local-test/
+*.mp3
+*.srt
